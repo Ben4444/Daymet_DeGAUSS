@@ -1,0 +1,37 @@
+{
+  "date": "2012-07-15",
+  "retrieved_utc": "2026-11-17T19:01:34.611659Z",
+  "sources": {
+    "daymet": "https://tds.gdex.ucar.edu/thredds/dodsC/files/d682806/daymet_v4_daily_na_tmax_2012.nc",
+    "gridmet": "https://www.reacchpna.org/thredds/dodsC/MET/tmmx/tmmx_2012.nc",
+    "narr": "https://psl.noaa.gov/thredds/dodsC/Datasets/NARR/monolevel/air.2m.2012.nc",
+    "ghcn": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2012.csv.gz"
+  },
+  "narr_statistic": "Maximum of eight 3-hourly 2-m air temperatures, 00\u201321 UTC; not continuous daily Tmax.",
+  "noaa_filter": "US CONUS stations with nonmissing TMAX and blank NOAA quality flag on the selected date.",
+  "buffers": "10-km geodesic radius on WGS84; illustrative proximity, not station representativeness.",
+  "files": {
+    "cartopy/shapefiles/natural_earth/cultural/ne_50m_admin_0_countries.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "cartopy/shapefiles/natural_earth/cultural/ne_50m_admin_0_countries.dbf": "4ec70fc63842df719ee1f9f7bb0469b528b1eab8099c44aea6c7339a10cacc4b",
+    "cartopy/shapefiles/natural_earth/cultural/ne_50m_admin_0_countries.prj": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+    "cartopy/shapefiles/natural_earth/cultural/ne_50m_admin_0_countries.shp": "94799b91827fb9f32c0c517d60281572abcf5e4647d19b7f52217071cc4fd30d",
+    "cartopy/shapefiles/natural_earth/cultural/ne_50m_admin_0_countries.shx": "1813a4b55c3e9db05b7f5f77adbfe7b8f8ad5bce870dab0f4e5ec937f0e5a791",
+    "cartopy/shapefiles/natural_earth/cultural/ne_50m_admin_1_states_provinces_lines.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "cartopy/shapefiles/natural_earth/cultural/ne_50m_admin_1_states_provinces_lines.dbf": "782eebfb5e5032d6ea5e47c0f698b6c336a624a987a87ff599988d18875478c0",
+    "cartopy/shapefiles/natural_earth/cultural/ne_50m_admin_1_states_provinces_lines.prj": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+    "cartopy/shapefiles/natural_earth/cultural/ne_50m_admin_1_states_provinces_lines.shp": "c117e2f2d2776e2d0504f32be833bbbd9fb7b4683cf70e2298b5cc385a25b883",
+    "cartopy/shapefiles/natural_earth/cultural/ne_50m_admin_1_states_provinces_lines.shx": "9f5009330cce9a5da1070123266caeebef17d2007a2c3ee60da14b8cadcdc606",
+    "cartopy/shapefiles/natural_earth/physical/ne_50m_lakes.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "cartopy/shapefiles/natural_earth/physical/ne_50m_lakes.dbf": "9c70f3ef0f7175f97ab4a8bc4d249449e95936b1eb75efb5db893c66c80dcdb7",
+    "cartopy/shapefiles/natural_earth/physical/ne_50m_lakes.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    "cartopy/shapefiles/natural_earth/physical/ne_50m_lakes.shp": "0b94256e53f0a252dde49b9c57a7a1461454ac6e248c1fd02874d826dc469254",
+    "cartopy/shapefiles/natural_earth/physical/ne_50m_lakes.shx": "8f90881410c4c26d36a976d9663f24e37965a05d34e26f1bf1cb8d609855e7b0",
+    "daymet_2012-07-15.nc": "49f0f91907e0d1206fb3086a15a1ebabb91e8230919028e8a7e3f85286c9931e",
+    "ghcn_2012-07-15.csv": "dc0dc09ac6b1768d6c7d36ff279dc522beeb8440bc4fe176da14c25fd9d49013",
+    "ghcnd-inventory.txt": "95be02499a07e99efc3905f7152fc1c6e3d48daeda4b659087497e0e18c65195",
+    "ghcnd-stations.txt": "437ee87f0343bcad408a492cf7a02163fb69255364c541b4006d5d76055d0dc3",
+    "gridmet_2012-07-15.nc": "59c0cfe2aa368eaa99a63ccde5471f479f00151a279844261319753d9a43adf7",
+    "narr_2012-07-15.nc": "a4419cdb1b2722ab121daca7ac224d63e3e29539f1a05f7bad01413ad18d93e5"
+  },
+  "storage": "Daymet cache losslessly compressed; original variable bytes verified in compression_validation.json"
+}

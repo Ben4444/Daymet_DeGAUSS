@@ -1,0 +1,58 @@
+{
+  "date": "2012-07-15",
+  "daymet_grid_shape": [
+    3264,
+    5823
+  ],
+  "daymet_native_spacing_m": 1000.0,
+  "gridmet_shape": [
+    585,
+    1386
+  ],
+  "gridmet_spacing_degrees": 0.041666666666671404,
+  "narr_shape": [
+    277,
+    349
+  ],
+  "narr_time_utc": [
+    "2012-07-15T00:00:00.000000000",
+    "2012-07-15T03:00:00.000000000",
+    "2012-07-15T06:00:00.000000000",
+    "2012-07-15T09:00:00.000000000",
+    "2012-07-15T12:00:00.000000000",
+    "2012-07-15T15:00:00.000000000",
+    "2012-07-15T18:00:00.000000000",
+    "2012-07-15T21:00:00.000000000"
+  ],
+  "narr_max_coordinate_error_degrees": 0.0096395759474035,
+  "narr_max_coordinate_error_m": 220.3243965708911,
+  "stations_plotted": 7992,
+  "noaa_tmax_min_max_c": [
+    7.8,
+    44.4
+  ],
+  "buffer_max_radius_error_m": 3.4779077395796776e-09,
+  "map_crs_wkt": "PROJCRS[\"undefined\",BASEGEOGCRS[\"undefined\",DATUM[\"undefined\",ELLIPSOID[\"undefined\",6378137,298.257223563,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8901]]],CONVERSION[\"unknown\",METHOD[\"Lambert Conic Conformal (2SP)\",ID[\"EPSG\",9802]],PARAMETER[\"Latitude of 1st standard parallel\",25,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8823]],PARAMETER[\"Latitude of 2nd standard parallel\",60,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8824]],PARAMETER[\"Latitude of false origin\",42.5,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8821]],PARAMETER[\"Longitude of false origin\",-100,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8822]],PARAMETER[\"Easting at false origin\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8826]],PARAMETER[\"Northing at false origin\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8827]]],CS[Cartesian,2],AXIS[\"(E)\",east,ORDER[1],LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]],AXIS[\"(N)\",north,ORDER[2],LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]]",
+  "spatial_interpolation": "None: native Daymet raster and projected gridMET/NARR cell corners; no common-grid regridding.",
+  "chicago_inset_width_m": 110000,
+  "chicago_inset_grid_shapes": [
+    [
+      112,
+      112
+    ],
+    [
+      30,
+      40
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "chicago_inset_bounds_projected_m": [
+    920779.9669062021,
+    1030779.9669062021,
+    -48391.169834901666,
+    61608.830165098334
+  ]
+}

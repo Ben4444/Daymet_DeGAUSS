@@ -1,0 +1,2 @@
+# Preserve NOAA's fixed-width source metadata, including trailing field padding.
+source_data/ghcnd-*.txt -diff -text whitespace=-blank-at-eol

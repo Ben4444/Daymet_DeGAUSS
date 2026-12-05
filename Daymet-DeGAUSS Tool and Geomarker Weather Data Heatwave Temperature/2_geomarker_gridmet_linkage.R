@@ -106,5 +106,5 @@ centroids_gridmet <- centroids_gridmet %>%
   rename(tmax_gridmet = gridmet_tmmx,
          tmin_gridmet = gridmet_tmmn)
 
-# Writing the linked gridMET temperature data data out
+# Writing the linked gridMET temperature data out
 write_csv(centroids_gridmet, "centroids_gridmet.csv")
